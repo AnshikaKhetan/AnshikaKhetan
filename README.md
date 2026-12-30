@@ -1,12 +1,17 @@
 ## Hey, I'm Anshika Khetan! 👋
 
 🎓 Computer Science Graduate
+
 I'm passionate about technology, innovation and continuous learning. I enjoy exploring new ideas, understanding how things work and discovering ways technology can solve real-world problems.
 
 💻 Areas of Interest
+
 Software Development
+
 Emerging Technologies
+
 Artificial Intelligence
+
 Problem Solving
 
 🌱 Currently Exploring
